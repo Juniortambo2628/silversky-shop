@@ -1,0 +1,135 @@
+/* ── Container ── */
+.container { max-width: 1100px; margin: 0 auto; padding: 30px 20px; }
+
+/* ── Header ── */
+.header {
+  background: linear-gradient(135deg, var(--brand-teal) 0%, var(--brand-teal-dark) 100%);
+  color: #fff; padding: 14px 28px; display: flex; align-items: center; justify-content: space-between;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.12); position: sticky; top: 0; z-index: 100;
+}
+.header img { height: 36px; }
+.header h1 { font-size: 20px; font-weight: 700; }
+.header a { color: #fff; font-size: 13px; opacity: 0.9; text-decoration: none; }
+.header a:hover { opacity: 1; text-decoration: underline; }
+
+/* ── Nav Dropdown ── */
+.nav-dropdown { position: relative; padding-bottom: 8px; }
+.nav-dropdown-trigger { color: #fff; font-size: 13px; text-decoration: none; opacity: 0.9; cursor: pointer; }
+.nav-dropdown-trigger:hover { opacity: 1; }
+.nav-dropdown-menu {
+  display: none; position: absolute; top: 100%; right: 0; background: #fff;
+  border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.15); min-width: 180px;
+  z-index: 100; padding: 6px 0; margin-top: -2px;
+}
+.nav-dropdown:hover .nav-dropdown-menu { display: block; }
+.nav-dropdown-menu a {
+  display: block; padding: 10px 16px; font-size: 13px; color: #333;
+  text-decoration: none; transition: background 0.15s;
+}
+.nav-dropdown-menu a:hover { background: var(--brand-teal-pale); color: var(--brand-teal); }
+
+/* ── Footer ── */
+.footer { background: var(--color-text); color: #fff; text-align: center; padding: 32px 20px; margin-top: 40px; }
+.footer img { height: 32px; margin-bottom: 12px; opacity: 0.9; }
+.footer p { font-size: 12px; opacity: 0.7; margin: 4px 0; }
+.footer .tagline { font-style: italic; margin-top: 12px; opacity: 0.5; font-size: 11px; }
+
+/* ── Section Card ── */
+.section { background: #fff; border-radius: 10px; box-shadow: var(--shadow-md); padding: 28px; margin-bottom: 24px; }
+.section h2 { font-size: 18px; font-weight: 700; margin-bottom: 20px; color: var(--color-text); padding-bottom: 12px; border-bottom: 2px solid var(--brand-teal-pale); }
+
+/* ── Submit Button ── */
+.submit-btn { width: 100%; padding: 14px; background: var(--brand-teal); color: #fff; border: none; border-radius: 8px; cursor: pointer; font-size: 15px; font-weight: 700; font-family: inherit; transition: background 0.2s; }
+.submit-btn:hover { background: var(--brand-teal-dark); }
+.submit-btn:disabled { background: var(--color-border); cursor: not-allowed; }
+
+/* ── Badges ── */
+.badge { padding: 3px 9px; border-radius: 12px; font-size: 11px; font-weight: 700; text-transform: uppercase; white-space: nowrap; }
+.badge-Pending { background: var(--badge-pending-bg); color: var(--badge-pending-text); }
+.badge-Approved { background: var(--badge-approved-bg); color: var(--badge-approved-text); }
+.badge-Invoiced { background: var(--badge-invoiced-bg); color: var(--badge-invoiced-text); }
+.badge-Fulfilled { background: var(--badge-fulfilled-bg); color: var(--badge-fulfilled-text); }
+.badge-Cancelled { background: var(--badge-cancelled-bg); color: var(--badge-cancelled-text); }
+.badge-unverified { background: var(--badge-unverified-bg); color: var(--badge-unverified-text); }
+.badge-pending { background: var(--badge-pending-bg); color: var(--badge-pending-text); }
+.badge-verified { background: var(--badge-approved-bg); color: var(--badge-approved-text); }
+.badge-rejected { background: var(--badge-cancelled-bg); color: var(--badge-cancelled-text); }
+.badge-super { background: #EDE9FE; color: #5B21B6; }
+.badge-editor { background: var(--badge-pending-bg); color: var(--badge-pending-text); }
+.badge-order { background: var(--badge-invoiced-bg); color: var(--badge-invoiced-text); }
+.badge-db { background: var(--badge-approved-bg); color: var(--badge-approved-text); }
+.badge-catalog { background: var(--badge-unverified-bg); color: var(--badge-unverified-text); }
+
+/* ── Buttons ── */
+.btn { padding: 12px 28px; border-radius: 8px; font-size: 14px; font-weight: 600; font-family: inherit; cursor: pointer; text-decoration: none; display: inline-block; border: none; transition: all 0.2s; }
+.btn-primary { background: var(--brand-teal); color: #fff; }
+.btn-primary:hover { background: var(--brand-teal-dark); }
+.btn-outline { background: #fff; color: var(--brand-teal); border: 2px solid var(--brand-teal); }
+.btn-outline:hover { background: var(--brand-teal-pale); }
+.action-btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 18px; background: var(--brand-teal); color: #fff; border: none; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600; font-family: inherit; text-decoration: none; transition: background 0.2s; }
+.action-btn:hover { background: var(--brand-teal-dark); }
+.action-btn-outline { background: #fff; color: var(--brand-teal); border: 1.5px solid var(--brand-teal); }
+.action-btn-outline:hover { background: var(--brand-teal-pale); }
+
+/* ── Toast ── */
+.toast { position: fixed; bottom: 30px; right: 30px; background: var(--brand-teal); color: #fff; padding: 14px 24px; border-radius: 8px; font-size: 13px; font-weight: 600; box-shadow: 0 4px 16px rgba(0,0,0,0.2); transform: translateY(100px); opacity: 0; transition: all 0.3s; z-index: 300; pointer-events: none; }
+.toast.show { transform: translateY(0); opacity: 1; }
+
+/* ── Stock Bar ── */
+.stock-bar-wrap { flex: 1; height: 8px; background: #eee; border-radius: 4px; overflow: hidden; }
+.stock-bar { height: 100%; border-radius: 4px; }
+.bar-ok { background: var(--brand-teal); }
+.bar-warn { background: var(--color-warning); }
+.bar-crit { background: #dc2626; }
+.stock-pct { flex: 0 0 45px; text-align: right; font-weight: 700; }
+.stock-nums { flex: 0 0 70px; text-align: right; color: #999; }
+
+/* ── Order ID ── */
+.order-id { font-family: monospace; font-weight: 700; color: var(--brand-teal); font-size: 13px; }
+
+/* ── Detail / Item / Sum rows ── */
+.detail-row { display: flex; justify-content: space-between; padding: 8px 0; font-size: 13px; border-bottom: 1px solid var(--color-divider); }
+.detail-row .label { color: #888; }
+.item-row { display: flex; justify-content: space-between; padding: 10px 0; font-size: 13px; border-bottom: 1px solid var(--color-border-light); }
+.item-name { flex: 1; font-weight: 500; }
+.item-color { font-size: 11px; color: #888; }
+.item-qty { color: #888; min-width: 50px; text-align: center; }
+.item-price { font-weight: 600; color: var(--brand-teal); min-width: 80px; text-align: right; }
+.sum-line { display: flex; justify-content: space-between; padding: 6px 0; font-size: 14px; }
+.sum-line.total { font-weight: 700; font-size: 18px; border-top: 2px solid var(--brand-teal); padding-top: 12px; margin-top: 8px; }
+
+/* ── Empty State ── */
+.empty-state { text-align: center; padding: 60px 20px; color: #999; }
+.empty-state a { color: var(--brand-teal); font-weight: 600; text-decoration: none; }
+
+/* ── Back Link ── */
+.back-link { display: inline-block; margin-bottom: 20px; color: var(--brand-teal); font-size: 14px; font-weight: 500; text-decoration: none; }
+.back-link:hover { text-decoration: underline; }
+
+/* ── Lookup Form ── */
+.lookup-form { max-width: 500px; margin: 0 auto; padding: 40px 20px; }
+.lookup-form h1 { font-size: 24px; font-weight: 700; color: #1a1a1a; text-align: center; margin-bottom: 8px; }
+.lookup-form .subtitle { font-size: 14px; color: var(--color-text-secondary); text-align: center; margin-bottom: 24px; }
+
+/* ── Summary Card (sticky sidebar) ── */
+.summary-card { position: sticky; top: 20px; }
+
+/* ── Lookup Tabs ── */
+.lookup-tabs { display: flex; gap: 0; margin-bottom: 20px; border-bottom: 2px solid var(--color-border); }
+.lookup-tab { padding: 10px 20px; font-size: 13px; font-weight: 600; color: #888; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -2px; transition: all 0.2s; text-decoration: none; }
+.lookup-tab:hover { color: var(--brand-teal); }
+.lookup-tab.active { color: var(--brand-teal); border-bottom-color: var(--brand-teal); }
+
+/* ── Skeleton Loading ── */
+.skeleton {
+  background-color: #f6f7f8 !important;
+  background-image: linear-gradient(90deg, #f6f7f8 0%, #edeef1 20%, #f6f7f8 40%, #f6f7f8 100%) !important;
+  background-repeat: no-repeat !important;
+  background-size: 200% 100% !important;
+  display: inline-block;
+  animation: skeleton-shimmer 1.5s infinite linear;
+}
+@keyframes skeleton-shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}

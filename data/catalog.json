@@ -1,0 +1,2776 @@
+{
+    "CATEGORIES": [
+        {
+            "id": "furniture-chairs",
+            "name": "Chairs",
+            "icon": "🎑"
+        },
+        {
+            "id": "furniture-chairs-executive",
+            "name": "Executive Chairs",
+            "icon": "🎑"
+        },
+        {
+            "id": "furniture-chairs-bridal",
+            "name": "Bridal Chairs",
+            "icon": "🎑"
+        },
+        {
+            "id": "furniture-sofas",
+            "name": "Sofas & Armchairs",
+            "icon": "🛋️"
+        },
+        {
+            "id": "furniture-sofas-bridal",
+            "name": "Bridal Sofas",
+            "icon": "🛋️"
+        },
+        {
+            "id": "furniture-stools",
+            "name": "Barstools",
+            "icon": "🎑"
+        },
+        {
+            "id": "furniture-tables",
+            "name": "Tables",
+            "icon": "🎑"
+        },
+        {
+            "id": "furniture-tables-bar",
+            "name": "Bar Tables",
+            "icon": "🎑"
+        },
+        {
+            "id": "furniture-tables-high",
+            "name": "High Tables",
+            "icon": "🎑"
+        },
+        {
+            "id": "furniture-tables-bridal",
+            "name": "Bridal Tables",
+            "icon": "🎑"
+        },
+        {
+            "id": "furniture-outdoor",
+            "name": "Outdoor Furniture",
+            "icon": "🌿"
+        },
+        {
+            "id": "furniture-tents",
+            "name": "Tents & Marquees",
+            "icon": "⛺"
+        },
+        {
+            "id": "furniture-flooring",
+            "name": "Flooring & Carpeting",
+            "icon": "🟫"
+        },
+        {
+            "id": "furniture-decor",
+            "name": "Decor & Styling",
+            "icon": "🎀"
+        },
+        {
+            "id": "furniture-chandeliers",
+            "name": "Chandeliers",
+            "icon": "💡"
+        },
+        {
+            "id": "furniture-structures",
+            "name": "Event Structures & Partitions",
+            "icon": "🏛️"
+        },
+        {
+            "id": "furniture-climate",
+            "name": "Climate Control",
+            "icon": "❄️"
+        },
+        {
+            "id": "catering-general",
+            "name": "Catering Services",
+            "icon": "🍽️"
+        },
+        {
+            "id": "catering-vip",
+            "name": "VIP Catering",
+            "icon": "🍽️"
+        },
+        {
+            "id": "catering-beverage",
+            "name": "Beverages",
+            "icon": "☕"
+        },
+        {
+            "id": "catering-roasters",
+            "name": "Roasters",
+            "icon": "🍽️"
+        },
+        {
+            "id": "catering-banquet",
+            "name": "Banquet Set Up",
+            "icon": "🍽️"
+        },
+        {
+            "id": "sanitation-trailers",
+            "name": "Toilet Trailers",
+            "icon": "🚾"
+        },
+        {
+            "id": "sanitation-portable",
+            "name": "Portable Toilets",
+            "icon": "🚾"
+        },
+        {
+            "id": "sanitation-showers",
+            "name": "Shower Trailers",
+            "icon": "🚿"
+        },
+        {
+            "id": "sanitation-handwash",
+            "name": "Handwash Stations",
+            "icon": "🚿"
+        },
+        {
+            "id": "sanitation-equipment",
+            "name": "Equipment",
+            "icon": "🚾"
+        },
+        {
+            "id": "sanitation-transport",
+            "name": "Transport",
+            "icon": "🚚"
+        },
+        {
+            "id": "av-audio",
+            "name": "Audio Systems",
+            "icon": "🎤"
+        },
+        {
+            "id": "av-staging",
+            "name": "Stages & Trussing",
+            "icon": "🎤"
+        },
+        {
+            "id": "av-screens",
+            "name": "LED Screens",
+            "icon": "📺"
+        },
+        {
+            "id": "av-lighting",
+            "name": "Lighting Systems",
+            "icon": "💡"
+        },
+        {
+            "id": "av-broadcast",
+            "name": "Broadcasting",
+            "icon": "📺"
+        },
+        {
+            "id": "av-production",
+            "name": "Video Production",
+            "icon": "🎬"
+        },
+        {
+            "id": "av-crowd-control",
+            "name": "Crowd Control",
+            "icon": "🚧"
+        },
+        {
+            "id": "av-power",
+            "name": "Power & Generators",
+            "icon": "⚡"
+        }
+    ],
+    "PRODUCTS": [
+        {
+            "id": "CH001",
+            "code": "SSE-CH001",
+            "name": "BANQUET CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Blue"
+                },
+                {
+                    "id": "02",
+                    "name": "Red"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 150.0,
+            "price_display": "KSh 150",
+            "description": "Sturdy stacking banquet chair.",
+            "unit": "per piece (plain)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Fabric and metal frame",
+            "image": "/images/products/furniture/furniture-ch001-banquet-chairs.webp",
+            "notes": "Also available w/ spandex cover at KSh 250"
+        },
+        {
+            "id": "CH002",
+            "code": "SSE-CH002",
+            "name": "PLASTIC CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 50.0,
+            "price_display": "KSh 50",
+            "description": "Best-value plastic chair.",
+            "unit": "per piece (plain)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Plastic",
+            "image": "/images/products/furniture/furniture-ch002-plastic-chairs.jpg",
+            "notes": "Also available w/ spandex cover at KSh 80"
+        },
+        {
+            "id": "CH003",
+            "code": "SSE-CH003",
+            "name": "PLUSH RED VELVET CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Red"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 200.0,
+            "price_display": "KSh 200",
+            "description": "",
+            "unit": "per piece (plain)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Velvet fabric, metal frame",
+            "image": "/images/products/furniture/furniture-ch003-plush-red-velvet-chairs.jpg",
+            "notes": "Also available w/ spandex cover at KSh 300"
+        },
+        {
+            "id": "CH004",
+            "code": "SSE-CH004",
+            "name": "MAUI CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 650.0,
+            "price_display": "KSh 650",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "ABS hard plastic (carries up to 300 lbs)",
+            "image": "/images/products/furniture/furniture-ch004-maui-chairs.webp"
+        },
+        {
+            "id": "CH005",
+            "code": "SSE-CH005",
+            "name": "ORSO CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Black"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 550.0,
+            "price_display": "KSh 550",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "ABS plastic",
+            "image": "/images/products/furniture/furniture-ch005-orso-chairs.webp"
+        },
+        {
+            "id": "CH006",
+            "code": "SSE-CH006",
+            "name": "ORSO ARMCHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 650.0,
+            "price_display": "KSh 650",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "ABS plastic",
+            "image": "/images/products/furniture/furniture-ch006-orso-armchairs.webp"
+        },
+        {
+            "id": "CH007",
+            "code": "SSE-CH007",
+            "name": "IVINTA CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Grey"
+                },
+                {
+                    "id": "02",
+                    "name": "Turquoise"
+                },
+                {
+                    "id": "03",
+                    "name": "Canary Yellow"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 700.0,
+            "price_display": "KSh 700",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood and fabric",
+            "image": "/images/products/furniture/furniture-ch007-ivinta-chairs.webp"
+        },
+        {
+            "id": "CH008",
+            "code": "SSE-CH008",
+            "name": "BROOKE CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Midnight Blue"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 600.0,
+            "price_display": "KSh 600",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood and fabric",
+            "image": "/images/products/furniture/furniture-ch008-brooke-chairs.webp"
+        },
+        {
+            "id": "CH009",
+            "code": "SSE-CH009",
+            "name": "SLED CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Black"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 450.0,
+            "price_display": "KSh 450",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "ABS and metal",
+            "image": "/images/products/furniture/furniture-ch009-sled-chairs.jpg"
+        },
+        {
+            "id": "CH010",
+            "code": "SSE-CH010",
+            "name": "WEBB CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Black"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 350.0,
+            "price_display": "KSh 350",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Plastic",
+            "image": "/images/products/furniture/furniture-ch010-webb-chairs.webp"
+        },
+        {
+            "id": "CH011",
+            "code": "SSE-CH011",
+            "name": "ARIA CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Green"
+                },
+                {
+                    "id": "03",
+                    "name": "Blush"
+                },
+                {
+                    "id": "04",
+                    "name": "Black"
+                },
+                {
+                    "id": "05",
+                    "name": "Red"
+                },
+                {
+                    "id": "06",
+                    "name": "Blue"
+                },
+                {
+                    "id": "07",
+                    "name": "Magenta"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 600.0,
+            "price_display": "KSh 600",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Velvet and metal (gold)",
+            "image": "/images/products/furniture/furniture-ch011-aria-chairs.jpg"
+        },
+        {
+            "id": "CH012",
+            "code": "SSE-CH012",
+            "name": "DIOR CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Gold"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 500.0,
+            "price_display": "KSh 500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood and PU leather",
+            "image": "/images/products/furniture/furniture-ch012-dior-chairs.jpg"
+        },
+        {
+            "id": "CH013",
+            "code": "SSE-CH013",
+            "name": "CHIAVARI CHAIRS",
+            "category_id": "furniture-chairs",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Gold"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 250.0,
+            "price_display": "KSh 250",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood/plastic",
+            "image": "/images/products/furniture/furniture-ch013-chiavari-chairs.jpg"
+        },
+        {
+            "id": "CH014",
+            "code": "SSE-CH014",
+            "name": "HONEYCOMB CHAIR",
+            "category_id": "furniture-chairs-bridal",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 2500.0,
+            "price_display": "KSh 2,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather/gold metal",
+            "image": "/images/products/furniture/furniture-ch014-honeycomb-chair.jpg"
+        },
+        {
+            "id": "CH015",
+            "code": "SSE-CH015",
+            "name": "CONTESSA THRONE CHAIR",
+            "category_id": "furniture-chairs-bridal",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 3000.0,
+            "price_display": "KSh 3,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather/gold metal",
+            "image": "/images/products/furniture/furniture-ch015-contessa-throne-chair.jpg"
+        },
+        {
+            "id": "CH016",
+            "code": "SSE-CH016",
+            "name": "ROYAL SOFA SET (SINGLE SEATER)",
+            "category_id": "furniture-sofas-bridal",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 2500.0,
+            "price_display": "KSh 2,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather/gold metal",
+            "image": "/images/products/furniture/furniture-ch016-royal-sofa-set.jpg",
+            "notes": "Also available as a double seater (KSh 3,500) or triple seater (KSh 4,200)."
+        },
+        {
+            "id": "CH017",
+            "code": "SSE-CH017",
+            "name": "CROWN HIGH CHAIR",
+            "category_id": "furniture-chairs-bridal",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Black"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 3500.0,
+            "price_display": "KSh 3,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Velvet/gold metal",
+            "image": "/images/products/furniture/furniture-ch017-crown-high-chair.jpg"
+        },
+        {
+            "id": "CH018",
+            "code": "SSE-CH018",
+            "name": "ANABEL CHAIR",
+            "category_id": "furniture-chairs-bridal",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Green"
+                },
+                {
+                    "id": "03",
+                    "name": "Blush"
+                },
+                {
+                    "id": "04",
+                    "name": "Black"
+                },
+                {
+                    "id": "05",
+                    "name": "Red"
+                },
+                {
+                    "id": "06",
+                    "name": "Blue"
+                },
+                {
+                    "id": "07",
+                    "name": "Magenta"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 600.0,
+            "price_display": "KSh 600",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Velvet/gold metal",
+            "image": "/images/products/furniture/furniture-ch018-anabel-chair.jpg"
+        },
+        {
+            "id": "CH019",
+            "code": "SSE-CH019",
+            "name": "VALERIE CHAIR",
+            "category_id": "furniture-chairs-executive",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 1000.0,
+            "price_display": "KSh 1,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and metal",
+            "image": "/images/products/furniture/furniture-ch019-valerie-chair.webp"
+        },
+        {
+            "id": "CH020",
+            "code": "SSE-CH020",
+            "name": "EXECUTIVE CHAIR",
+            "category_id": "furniture-chairs-executive",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Red"
+                },
+                {
+                    "id": "02",
+                    "name": "Grey"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 1300.0,
+            "price_display": "KSh 1,300",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and wood",
+            "image": "/images/products/furniture/furniture-ch020-executive-chair.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CH021",
+            "code": "SSE-CH021",
+            "name": "TOLIX CHAIR",
+            "category_id": "furniture-chairs-executive",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Black"
+                },
+                {
+                    "id": "03",
+                    "name": "Grey"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 500.0,
+            "price_display": "KSh 500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Metal (source doc lists 'leather and wood', likely an error)",
+            "image": "/images/products/furniture/furniture-ch021-tolix-chair.webp",
+            "notes": ""
+        },
+        {
+            "id": "ST001",
+            "code": "SSE-ST001",
+            "name": "BARSTOOL TRENT",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "L38xW38xH84cm",
+            "price": 900.0,
+            "price_display": "KSh 900",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and ABS",
+            "image": "/images/products/furniture/furniture-st001-barstool-trent.webp"
+        },
+        {
+            "id": "ST002",
+            "code": "SSE-ST002",
+            "name": "BARSTOOL TRENT II",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Black"
+                },
+                {
+                    "id": "02",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "L38xW38xH84cm",
+            "price": 1100.0,
+            "price_display": "KSh 1,100",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and ABS",
+            "image": "/images/products/furniture/furniture-st002-barstool-trent-ii.jpg"
+        },
+        {
+            "id": "ST003",
+            "code": "SSE-ST003",
+            "name": "TOLIX BARSTOOLS",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Black"
+                },
+                {
+                    "id": "03",
+                    "name": "Silver"
+                }
+            ],
+            "dimensions": "L44.5xW45xH76cm",
+            "price": 800.0,
+            "price_display": "KSh 800",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Metal and wood (swivel seat)",
+            "image": "/images/products/furniture/furniture-st003-tolix-barstools.webp"
+        },
+        {
+            "id": "ST004",
+            "code": "SSE-ST004",
+            "name": "TANA BARSTOOLS",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Black"
+                },
+                {
+                    "id": "03",
+                    "name": "Silver"
+                }
+            ],
+            "dimensions": "L44.5xW45xH76cm",
+            "price": 500.0,
+            "price_display": "KSh 500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Metal and wood (swivel seat)",
+            "image": "/images/products/furniture/furniture-st004-tana-barstools.webp"
+        },
+        {
+            "id": "ST005",
+            "code": "SSE-ST005",
+            "name": "CUBIX XL BARSTOOL",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Red"
+                },
+                {
+                    "id": "03",
+                    "name": "Black"
+                }
+            ],
+            "dimensions": "L38xW38xH74cm",
+            "price": 1250.0,
+            "price_display": "KSh 1,250",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and leather",
+            "image": "/images/products/furniture/furniture-st005-cubix-xl-barstool.webp"
+        },
+        {
+            "id": "ST006",
+            "code": "SSE-ST006",
+            "name": "SADDLE BARSTOOL",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Black"
+                },
+                {
+                    "id": "02",
+                    "name": "White"
+                },
+                {
+                    "id": "03",
+                    "name": "Red"
+                },
+                {
+                    "id": "04",
+                    "name": "Grey"
+                }
+            ],
+            "dimensions": "L37xW50xH77cm",
+            "price": 1250.0,
+            "price_display": "KSh 1,250",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and ABS",
+            "image": "/images/products/furniture/furniture-st006-saddle-barstool.webp"
+        },
+        {
+            "id": "ST007",
+            "code": "SSE-ST007",
+            "name": "BARSTOOL GINNY",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Grey"
+                }
+            ],
+            "dimensions": "L50xW47xH88cm",
+            "price": 1100.0,
+            "price_display": "KSh 1,100",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and fabric",
+            "image": "/images/products/furniture/furniture-st007-barstool-ginny.webp"
+        },
+        {
+            "id": "ST008",
+            "code": "SSE-ST008",
+            "name": "BARSTOOL GENARA",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Black"
+                }
+            ],
+            "dimensions": "L50xW47xH88cm",
+            "price": 950.0,
+            "price_display": "KSh 950",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and ABS",
+            "image": "/images/products/furniture/furniture-st008-barstool-genara.webp"
+        },
+        {
+            "id": "ST009",
+            "code": "SSE-ST009",
+            "name": "BARSTOOL SMILE",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Red"
+                },
+                {
+                    "id": "03",
+                    "name": "Black"
+                }
+            ],
+            "dimensions": "L46xW46xH81cm",
+            "price": 1000.0,
+            "price_display": "KSh 1,000",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and ABS",
+            "image": "/images/products/furniture/furniture-st009-barstool-smile.webp"
+        },
+        {
+            "id": "ST010",
+            "code": "SSE-ST010",
+            "name": "SADDLE BARSTOOL (WHITE)",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "L50xW43xH77cm",
+            "price": 1250.0,
+            "price_display": "KSh 1,250",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and ABS",
+            "image": "/images/products/furniture/furniture-st010-saddle-barstool-white.jpg",
+            "notes": ""
+        },
+        {
+            "id": "ST011",
+            "code": "SSE-ST011",
+            "name": "BARSTOOL ORSO",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "L58xW53xH104cm",
+            "price": 1200.0,
+            "price_display": "KSh 1,200",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood, metal and ABS",
+            "image": "/images/products/furniture/furniture-st011-barstool-orso.webp"
+        },
+        {
+            "id": "ST012",
+            "code": "SSE-ST012",
+            "name": "BARSTOOL ORSO ARMCHAIR",
+            "category_id": "furniture-stools",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "L58xW53xH104cm",
+            "price": 1300.0,
+            "price_display": "KSh 1,300",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood, metal and ABS",
+            "notes": ""
+        },
+        {
+            "id": "SOF001",
+            "code": "SSE-SOF001",
+            "name": "SOFA ZURICH (SINGLE SEATER)",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 1800.0,
+            "price_display": "KSh 1,800",
+            "description": "2-seater KSh 3,000",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and wood",
+            "image": "/images/products/furniture/furniture-sof001-sofa-zurich.webp"
+        },
+        {
+            "id": "SOF002",
+            "code": "SSE-SOF002",
+            "name": "SOFA ATLANTA (SINGLE SEATER)",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 1800.0,
+            "price_display": "KSh 1,800",
+            "description": "2-seater KSh 3,000. NOTE: existing OmniShop catalog.json has a 'Sofa Atlanta' already (SOF01, priced $365, different unit/currency) -- reconcile before import.",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and wood",
+            "image": "/images/products/furniture/furniture-sof002-sofa-atlanta.webp",
+            "notes": ""
+        },
+        {
+            "id": "SOF003",
+            "code": "SSE-SOF003",
+            "name": "SOFA JOZI (SINGLE SEATER)",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 1800.0,
+            "price_display": "KSh 1,800",
+            "description": "2-seater KSh 3,000, 3-seater KSh 4,000",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and wood",
+            "image": "/images/products/furniture/furniture-sof003-sofa-jozi.webp"
+        },
+        {
+            "id": "SOF004",
+            "code": "SSE-SOF004",
+            "name": "SOFA NERO (SINGLE SEATER)",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Black"
+                },
+                {
+                    "id": "02",
+                    "name": "Silver"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "2-seater KSh 3,000",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and chrome",
+            "image": "/images/products/furniture/furniture-sof004-sofa-nero.webp"
+        },
+        {
+            "id": "SOF005",
+            "code": "SSE-SOF005",
+            "name": "ARMCHAIR GALANA",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and wood",
+            "image": "/images/products/furniture/furniture-sof005-armchair-galana.webp"
+        },
+        {
+            "id": "SOF006",
+            "code": "SSE-SOF006",
+            "name": "FRENCH ARMCHAIR",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Turquoise"
+                },
+                {
+                    "id": "02",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Velvet and wood",
+            "image": "/images/products/furniture/furniture-sof006-french-armchair.webp"
+        },
+        {
+            "id": "SOF007",
+            "code": "SSE-SOF007",
+            "name": "ARMCHAIR ORLANDO",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather, wood",
+            "image": "/images/products/furniture/furniture-sof007-armchair-orlando.webp"
+        },
+        {
+            "id": "SOF008",
+            "code": "SSE-SOF008",
+            "name": "LEGO CORNER UNIT",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 2400.0,
+            "price_display": "KSh 2,400",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and chrome",
+            "image": "/images/products/furniture/furniture-sof008-lego-corner-unit.webp"
+        },
+        {
+            "id": "SOF009",
+            "code": "SSE-SOF009",
+            "name": "LEGO CHAIR (SINGLE SEATER)",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 1800.0,
+            "price_display": "KSh 1,800",
+            "description": "2-seater KSh 3,000",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and chrome",
+            "image": "/images/products/furniture/furniture-sof009-lego-chair.webp"
+        },
+        {
+            "id": "SOF010",
+            "code": "SSE-SOF010",
+            "name": "CHAIR PLANO",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Turquoise"
+                },
+                {
+                    "id": "02",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather and wood",
+            "image": "/images/products/furniture/furniture-sof010-chair-plano.webp"
+        },
+        {
+            "id": "SOF011",
+            "code": "SSE-SOF011",
+            "name": "CHAIR SWAN",
+            "category_id": "furniture-sofas",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Leather, wood",
+            "image": "/images/products/furniture/furniture-sof011-chair-swan.webp"
+        },
+        {
+            "id": "TAB001",
+            "code": "SSE-TAB001",
+            "name": "BANQUET TABLE DRESSED",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Orange"
+                },
+                {
+                    "id": "03",
+                    "name": "Gold"
+                },
+                {
+                    "id": "04",
+                    "name": "Red"
+                },
+                {
+                    "id": "05",
+                    "name": "Blue"
+                },
+                {
+                    "id": "06",
+                    "name": "Black"
+                },
+                {
+                    "id": "07",
+                    "name": "Green"
+                },
+                {
+                    "id": "08",
+                    "name": "Purple"
+                },
+                {
+                    "id": "09",
+                    "name": "Bronze"
+                }
+            ],
+            "dimensions": "",
+            "price": 450.0,
+            "price_display": "KSh 450",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "Available in 10-pax and 8-pax sizes",
+            "material": "Wood/metal",
+            "image": "/images/products/furniture/furniture-tab001-banquet-table-dressed.jpg",
+            "notes": "10% off with hire of tents"
+        },
+        {
+            "id": "TAB002",
+            "code": "SSE-TAB002",
+            "name": "RECTANGULAR TABLE DRESSED",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Orange"
+                },
+                {
+                    "id": "03",
+                    "name": "Gold"
+                },
+                {
+                    "id": "04",
+                    "name": "Red"
+                },
+                {
+                    "id": "05",
+                    "name": "Blue"
+                },
+                {
+                    "id": "06",
+                    "name": "Black"
+                },
+                {
+                    "id": "07",
+                    "name": "Green"
+                },
+                {
+                    "id": "08",
+                    "name": "Purple"
+                },
+                {
+                    "id": "09",
+                    "name": "Bronze"
+                }
+            ],
+            "dimensions": "8ft x 4ft",
+            "price": 600.0,
+            "price_display": "KSh 600",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood/metal",
+            "image": "/images/products/furniture/furniture-tab002-rectangular-table-dressed.jpg",
+            "notes": "10% off with hire of tents"
+        },
+        {
+            "id": "TAB003",
+            "code": "SSE-TAB003",
+            "name": "COCKTAIL TABLE",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Gold"
+                },
+                {
+                    "id": "03",
+                    "name": "Silver"
+                }
+            ],
+            "dimensions": "20cm x 30cm",
+            "price": 0,
+            "price_display": "POA",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood (brand: Liceria)",
+            "image": "/images/products/furniture/furniture-tab003-cocktail-table.webp",
+            "notes": ""
+        },
+        {
+            "id": "TAB004",
+            "code": "SSE-TAB004",
+            "name": "ORSO TABLE",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Black"
+                }
+            ],
+            "dimensions": "D80cm x H74cm",
+            "price": 1500.0,
+            "price_display": "KSh 1,500",
+            "description": "Glass top variant KSh 2,000 (see TAB005)",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood and metal",
+            "image": "/images/products/furniture/furniture-tab004-orso-table.webp"
+        },
+        {
+            "id": "TAB005",
+            "code": "SSE-TAB005",
+            "name": "ORSO TABLE GLASS",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Clear glass"
+                }
+            ],
+            "dimensions": "D80cm x H74cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Glass and wood",
+            "image": "/images/products/furniture/furniture-tab005-orso-table-glass.jpg"
+        },
+        {
+            "id": "TAB006",
+            "code": "SSE-TAB006",
+            "name": "CHROME CROSS TABLE",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Clear glass/chrome"
+                }
+            ],
+            "dimensions": "D80cm x H76cm",
+            "price": 3000.0,
+            "price_display": "KSh 3,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and glass",
+            "image": "/images/products/furniture/furniture-tab006-chrome-cross-table.jpg"
+        },
+        {
+            "id": "TAB007",
+            "code": "SSE-TAB007",
+            "name": "MEDOLA TABLE",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "L140cm x D80cm x H76cm",
+            "price": 2500.0,
+            "price_display": "KSh 2,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "Available in multiple sizes, up to KSh 5,500",
+            "material": "Wood/chrome",
+            "image": "/images/products/furniture/furniture-tab007-medola-table.webp",
+            "notes": ""
+        },
+        {
+            "id": "TAB008",
+            "code": "SSE-TAB008",
+            "name": "CRISS-CROSS TABLE",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "D80cm x H74cm",
+            "price": 1500.0,
+            "price_display": "KSh 1,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood/plastic",
+            "image": "/images/products/furniture/furniture-tab008-criss-cross-table.jpg"
+        },
+        {
+            "id": "TAB009",
+            "code": "SSE-TAB009",
+            "name": "TABLE ORFINI",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "D80cm x H76cm",
+            "price": 1500.0,
+            "price_display": "KSh 1,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood",
+            "image": "/images/products/furniture/furniture-tab009-table-orfini.webp"
+        },
+        {
+            "id": "TAB010",
+            "code": "SSE-TAB010",
+            "name": "CROSS CONFERENCE TABLE",
+            "category_id": "furniture-tables",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Cherry"
+                }
+            ],
+            "dimensions": "D80cm x H76cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood",
+            "image": "/images/products/furniture/furniture-tab010-cross-conference-table.webp"
+        },
+        {
+            "id": "TAB011",
+            "code": "SSE-TAB011",
+            "name": "ALBA REDO BARTABLE",
+            "category_id": "furniture-tables-bar",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                },
+                {
+                    "id": "02",
+                    "name": "Black"
+                }
+            ],
+            "dimensions": "D60cm x H76cm",
+            "price": 1500.0,
+            "price_display": "KSh 1,500",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and wood",
+            "image": "/images/products/furniture/furniture-tab011-alba-redo-bartable.jpg"
+        },
+        {
+            "id": "TAB012",
+            "code": "SSE-TAB012",
+            "name": "ALBA REDO GLASS BARTABLE",
+            "category_id": "furniture-tables-bar",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Clear glass"
+                }
+            ],
+            "dimensions": "D60cm x H76cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "",
+            "unit": "per piece (adjustable height)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Chrome and glass",
+            "image": "/images/products/furniture/furniture-tab012-alba-redo-glass-bartable.jpg"
+        },
+        {
+            "id": "TAB013",
+            "code": "SSE-TAB013",
+            "name": "BARTABLE ORSO",
+            "category_id": "furniture-tables-bar",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "D60cm x H110cm",
+            "price": 1500.0,
+            "price_display": "KSh 1,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood, metal",
+            "image": "/images/products/furniture/furniture-tab013-bartable-orso.jpg"
+        },
+        {
+            "id": "TAB014",
+            "code": "SSE-TAB014",
+            "name": "BARTABLE CURVE",
+            "category_id": "furniture-tables-bar",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Oak"
+                },
+                {
+                    "id": "02",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "D80cm x H80/110cm",
+            "price": 2000.0,
+            "price_display": "KSh 2,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood, metal",
+            "image": "/images/products/furniture/furniture-tab014-bartable-curve.jpg"
+        },
+        {
+            "id": "TAB015",
+            "code": "SSE-TAB015",
+            "name": "ZENITH HIGH TABLE",
+            "category_id": "furniture-tables-high",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Oak"
+                },
+                {
+                    "id": "02",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "L60xW60xH110cm",
+            "price": 1500.0,
+            "price_display": "KSh 1,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood, metal",
+            "image": "/images/products/furniture/furniture-tab015-zenith-high-table.webp"
+        },
+        {
+            "id": "TAB016",
+            "code": "SSE-TAB016",
+            "name": "HIGH TABLE LEVANTE",
+            "category_id": "furniture-tables-high",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "L170xD60xH110cm",
+            "price": 2500.0,
+            "price_display": "KSh 2,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood",
+            "image": "/images/products/furniture/furniture-tab016-high-table-levante.webp"
+        },
+        {
+            "id": "TAB017",
+            "code": "SSE-TAB017",
+            "name": "RUSTIC TABLE LEVANTE",
+            "category_id": "furniture-tables-high",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Oak"
+                }
+            ],
+            "dimensions": "L170xD60xH110cm",
+            "price": 2800.0,
+            "price_display": "KSh 2,800",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Wood",
+            "image": "/images/products/furniture/furniture-tab017-rustic-table-levante.jpg"
+        },
+        {
+            "id": "TAB018A",
+            "code": "SSE-TAB018A",
+            "name": "ROSE CAKE TABLE",
+            "category_id": "furniture-tables-bridal",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Gold"
+                },
+                {
+                    "id": "02",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "",
+            "price": 5500.0,
+            "price_display": "KSh 5,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Metal/glass/perspex",
+            "image": "/images/products/furniture/furniture-tab018a-rose-cake-table.jpg",
+            "notes": ""
+        },
+        {
+            "id": "TAB018B",
+            "code": "SSE-TAB018B",
+            "name": "RUSTIC PALLET SET",
+            "category_id": "furniture-outdoor",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 7000.0,
+            "price_display": "KSh 7,000",
+            "description": "",
+            "unit": "per set (seats 8 pax)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "Seats 8 pax",
+            "material": "Wood",
+            "image": "/images/products/furniture/furniture-tab018b-rustic-pallet-set.webp",
+            "notes": ""
+        },
+        {
+            "id": "TAB019A",
+            "code": "SSE-TAB019A",
+            "name": "SPIRAL CAKE TABLE",
+            "category_id": "furniture-tables-bridal",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Gold"
+                },
+                {
+                    "id": "02",
+                    "name": "White"
+                }
+            ],
+            "dimensions": "",
+            "price": 5000.0,
+            "price_display": "KSh 5,000",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Metal/glass",
+            "image": "/images/products/furniture/furniture-tab019a-spiral-cake-table.jpg",
+            "notes": ""
+        },
+        {
+            "id": "TAB019B",
+            "code": "SSE-TAB019B",
+            "name": "BRIDAL TABLE",
+            "category_id": "furniture-tables-bridal",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Gold"
+                },
+                {
+                    "id": "02",
+                    "name": "Silver"
+                }
+            ],
+            "dimensions": "",
+            "price": 5500.0,
+            "price_display": "KSh 5,500",
+            "description": "",
+            "unit": "per piece",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": "Metal/glass",
+            "image": "/images/products/furniture/furniture-tab019b-bridal-table.jpg",
+            "notes": ""
+        },
+        {
+            "id": "TAB019C",
+            "code": "SSE-TAB019C",
+            "name": "BARREL SET",
+            "category_id": "furniture-outdoor",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 7000.0,
+            "price_display": "KSh 7,000",
+            "description": "",
+            "unit": "per set (seats 4 pax)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "Seats 4 pax",
+            "material": "Wood",
+            "image": "/images/products/furniture/furniture-tab019c-barrel-set.webp",
+            "notes": ""
+        },
+        {
+            "id": "TAB020",
+            "code": "SSE-TAB020",
+            "name": "PICNIC BENCH SET",
+            "category_id": "furniture-outdoor",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 7000.0,
+            "price_display": "KSh 7,000",
+            "description": "",
+            "unit": "per set (seats 6 pax)",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "Seats 6 pax",
+            "material": "Wood",
+            "image": "/images/products/furniture/furniture-tab020-picnic-bench-set.webp"
+        },
+        {
+            "id": "CAT001",
+            "code": "SSE-CAT001",
+            "name": "STANDARD CATERING SERVICE",
+            "category_id": "catering-general",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Full-service event catering — professional chefs, service staff, and complete table service tailored to your event and menu.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/catering/catering-cat001-standard-catering-service.jpg",
+            "notes": "Pricing depends on your menu and guest count — we’ll quote it for you."
+        },
+        {
+            "id": "CAT002",
+            "code": "SSE-CAT002",
+            "name": "VIP CATERING SERVICE",
+            "category_id": "catering-vip",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Premium VIP catering for distinguished guests: refined menus, elevated presentation, and dedicated attentive service.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/catering/catering-cat002-vip-catering-service.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CAT003",
+            "code": "SSE-CAT003",
+            "name": "VIP / GOLD SERVICE (PLATES & CUTLERY)",
+            "category_id": "catering-vip",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Elegant and distinctive gold-plated plates and cutlery for a truly premium table setting.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "Serving up to 1,000 pax",
+            "material": "Gold-plated plates and cutlery",
+            "image": "/images/products/catering/catering-cat003-vip-gold-service.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CAT004",
+            "code": "SSE-CAT004",
+            "name": "COFFEE AND TEA SERVICE",
+            "category_id": "catering-beverage",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Kenyan coffee and teas, freshly brewed and served with all condiments and snacks.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/catering/catering-cat004-coffee-and-tea-service.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CAT005",
+            "code": "SSE-CAT005",
+            "name": "SPECIALTY COFFEE MACHINES FOR HIRE",
+            "category_id": "catering-beverage",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Self-serve specialty coffee machines for hire, supplied with all coffee accessories and condiments included — a special touch your guests will appreciate.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/catering/catering-cat005-specialty-coffee-machines.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CAT006",
+            "code": "SSE-CAT006",
+            "name": "BARISTA STATION",
+            "category_id": "catering-beverage",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Make a statement with your own barista station and baristas, brewing delicious, fresh coffees live at your event.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/catering/catering-cat006-barista-station.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CAT007",
+            "code": "SSE-CAT007",
+            "name": "COCKTAIL SERVICE",
+            "category_id": "catering-beverage",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Professional cocktail and bar service with skilled mixologists crafting drinks to suit your event.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/catering/catering-cat007-cocktail-service.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CAT008",
+            "code": "SSE-CAT008",
+            "name": "BULL ROASTER",
+            "category_id": "catering-roasters",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "A real conversation piece — our bull roaster (1 bull) delivers great meats roasted to perfection, hygienically and efficiently. Comes with an expert roaster to manage the process from start to finish.",
+            "unit": "per hire (1 bull)",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "1 whole bull",
+            "material": null,
+            "image": "/images/products/catering/catering-cat008-bull-roaster.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CAT009",
+            "code": "SSE-CAT009",
+            "name": "GOAT ROASTER",
+            "category_id": "catering-roasters",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Goat roaster delivering succulent, perfectly roasted meat. Comes with an expert roaster to manage the process from start to finish.",
+            "unit": "per hire (2 goats)",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "Up to 2 goats",
+            "material": null,
+            "image": "/images/products/catering/catering-cat009-goat-roaster.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CAT010",
+            "code": "SSE-CAT010",
+            "name": "CHICKEN ROASTER",
+            "category_id": "catering-roasters",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Chicken roaster for great roasted chicken at scale, prepared hygienically and efficiently. Comes with an expert roaster to manage the process from start to finish.",
+            "unit": "per hire (40 chickens)",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "Up to 40 chickens",
+            "material": null,
+            "image": "/images/products/catering/catering-cat010-chicken-roaster.jpg",
+            "notes": ""
+        },
+        {
+            "id": "CAT011",
+            "code": "SSE-CAT011",
+            "name": "FULL BANQUET SET UP",
+            "category_id": "catering-banquet",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Full banqueting set-ups including tables, chairs, linens, and décor — everything needed to stage a complete event.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "Up to 5,000 pax",
+            "material": null,
+            "image": "/images/products/catering/catering-cat011-full-banquet-set-up.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN001",
+            "code": "SSE-SAN001",
+            "name": "VVIP PLATINUM LUXURY TRAILER",
+            "category_id": "sanitation-trailers",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Beautifully fitted, ultra-luxury trailers - large and roomy with granite countertops, real mahogany fittings and doors, modern sanitary fixtures, fixed inbuilt mirrors, and mood lighting and music.",
+            "unit": "per hire",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "Available in 2, 4 and 7 doors (up to 7 toilets/urinals)",
+            "material": "Granite countertops, mahogany fittings, mood lighting",
+            "image": "/images/products/sanitation/sanitation-san001-vvip-platinum-trailer.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN002",
+            "code": "SSE-SAN002",
+            "name": "VVIP PRESIDENTIAL TOILET TRAILER",
+            "category_id": "sanitation-trailers",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 35000.0,
+            "price_display": "KSh 35,000",
+            "description": "Presidential-grade luxury toilet trailer for the most distinguished guests and occasions.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "2 doors",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san002-vvip-presidential-toilet-trailer.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN003",
+            "code": "SSE-SAN003",
+            "name": "EXECUTIVE DOUBLE TRAILER (2-UNIT, 1 GENTS/1 LADIES)",
+            "category_id": "sanitation-trailers",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 20000.0,
+            "price_display": "KSh 20,000",
+            "description": "Double-door executive mobile toilets (2-unit): one gents and one ladies, with modern sanitary fixtures and fittings.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "2 doors (1 gents / 1 ladies)",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san003-executive-double-trailer.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN004",
+            "code": "SSE-SAN004",
+            "name": "CLASSIC EXECUTIVE TRAILER",
+            "category_id": "sanitation-trailers",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 45000.0,
+            "price_display": "KSh 45,000",
+            "description": "Roomy \"Classic\" executive trailer with modern sanitary fixtures - 3 ladies, 1 gents and 3 urinals.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "2 and 4 doors",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san004-classic-executive-trailer.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN005",
+            "code": "SSE-SAN005",
+            "name": "EXECUTIVE URINAL TRAILER",
+            "category_id": "sanitation-trailers",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 65000.0,
+            "price_display": "KSh 65,000",
+            "description": "Well-appointed executive trailer fitted with 22 urinals - great for large-scale events.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "22 urinals",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san005-executive-urinal-trailer.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN006",
+            "code": "SSE-SAN006",
+            "name": "BINGO LONG EXECUTIVE TRAILER",
+            "category_id": "sanitation-trailers",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Extra-large \"Bingo\" long executive trailer for high-capacity requirements.",
+            "unit": "per hire",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "7 doors",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san006-bingo-long-executive-trailer.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN007",
+            "code": "SSE-SAN007",
+            "name": "TRAILER TOILETS FOR PERSONS WITH SPECIAL NEEDS (DISABILITY)",
+            "category_id": "sanitation-trailers",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 37500.0,
+            "price_display": "KSh 37,500",
+            "description": "Accessible trailer toilets designed for persons with special needs / people living with disabilities.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "2 doors",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san007-trailer-toilets-special-needs.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN008",
+            "code": "SSE-SAN008",
+            "name": "VIP TRAILER",
+            "category_id": "sanitation-trailers",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 9000.0,
+            "price_display": "KSh 9,000",
+            "description": "Luxury double trailer with modern sanitary fixtures and fittings - solar powered and eco-friendly.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "1 door",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san008-vip-trailer.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN009",
+            "code": "SSE-SAN009",
+            "name": "DISABLED TOILET PORTALOO",
+            "category_id": "sanitation-portable",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 10000.0,
+            "price_display": "KSh 10,000",
+            "description": "Single portaloo designed for the differently abled / people living with disabilities.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "1 door",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san009-disabled-toilet-portaloo.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN010",
+            "code": "SSE-SAN010",
+            "name": "PORTABLE TOILET (SINGLE UNIT / PORTALOO)",
+            "category_id": "sanitation-portable",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 5000.0,
+            "price_display": "KSh 5,000",
+            "description": "Modern and clean single portable toilets (portaloos). Bush urinals also available.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "1 door",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san010-portable-toilet-single-unit.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN011",
+            "code": "SSE-SAN011",
+            "name": "SHOWER TRAILER",
+            "category_id": "sanitation-showers",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 70000.0,
+            "price_display": "KSh 70,000",
+            "description": "Well-appointed trailer with 6 shower stalls, each fitted with hot-water showers and bathing amenities (towels, soap). Each stall is cleaned and sanitized after use, with shower attendants on hand.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "6 hot showers - up to 30 pax per hire",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san011-shower-trailer.jpg",
+            "notes": "6 hot showers per trailer. An additional water bowser may be required."
+        },
+        {
+            "id": "SAN012",
+            "code": "SSE-SAN012",
+            "name": "HANDWASH STATION -- DOUBLE",
+            "category_id": "sanitation-handwash",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 8000.0,
+            "price_display": "KSh 8,000",
+            "description": "Double handwash basin station for convenient guest hygiene.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "2 doors/basins",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san012-handwash-double.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN013",
+            "code": "SSE-SAN013",
+            "name": "HANDWASH STATION -- SINGLE STAINLESS STEEL",
+            "category_id": "sanitation-handwash",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 6000.0,
+            "price_display": "KSh 6,000",
+            "description": "Single stainless-steel handwash basin station. Mobile sanitizer units also available.",
+            "unit": "per hire",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": "1 basin",
+            "material": null,
+            "image": "/images/products/sanitation/sanitation-san013-handwash-single-stainless.jpg",
+            "notes": ""
+        },
+        {
+            "id": "SAN014",
+            "code": "SSE-SAN014",
+            "name": "EXHAUSTER TRUCK",
+            "category_id": "sanitation-equipment",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 35000.0,
+            "price_display": "KSh 35,000",
+            "description": "Exhauster truck for efficient, hygienic waste removal and servicing.",
+            "unit": "per day",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "notes": "Mileage charged separately."
+        },
+        {
+            "id": "SAN015",
+            "code": "SSE-SAN015",
+            "name": "BOWSER",
+            "category_id": "sanitation-equipment",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Water bowser for on-site fresh-water supply.",
+            "unit": "per hire",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "notes": ""
+        },
+        {
+            "id": "SAN016",
+            "code": "SSE-SAN016",
+            "name": "TRANSPORT OF ONE TRAILER TOILET",
+            "category_id": "sanitation-transport",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 100.0,
+            "price_display": "KSh 100",
+            "description": "Transport of trailer toilets to and from your site, charged per kilometre.",
+            "unit": "per km",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "notes": "Charged per kilometre for each trailer toilet."
+        },
+        {
+            "id": "SAN017",
+            "code": "SSE-SAN017",
+            "name": "TRANSPORT OF ONE HANDWASH STATION",
+            "category_id": "sanitation-transport",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 50.0,
+            "price_display": "KSh 50",
+            "description": "Transport of handwash stations to and from your site, charged per kilometre.",
+            "unit": "per km",
+            "is_poa": false,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "notes": "Charged per kilometre for each handwash station."
+        },
+        {
+            "id": "AVT001",
+            "code": "SSE-AVT001",
+            "name": "STATE-OF-THE-ART AUDIO SYSTEM",
+            "category_id": "av-audio",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "State-of-the-art audio system with capacity for crowds up to 70,000 pax.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "Crowds up to 70,000 pax",
+            "material": null,
+            "image": "/images/products/av/av-avt001-audio-system.jpg",
+            "notes": ""
+        },
+        {
+            "id": "AVT002",
+            "code": "SSE-AVT002",
+            "name": "STAGES AND TRUSSING",
+            "category_id": "av-staging",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Over 1,000 sqm of staging and the largest truss tents in the region.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "Over 1,000 sqm of stage",
+            "material": null,
+            "image": "/images/products/av/av-avt002-stages-and-trussing.jpg",
+            "notes": ""
+        },
+        {
+            "id": "AVT003",
+            "code": "SSE-AVT003",
+            "name": "LED SCREENS",
+            "category_id": "av-screens",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "High-brightness indoor and outdoor LED screens for any event.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/av/av-avt003-led-screens.jpg",
+            "notes": ""
+        },
+        {
+            "id": "AVT004",
+            "code": "SSE-AVT004",
+            "name": "INTERACTIVE LIGHTING SYSTEMS",
+            "category_id": "av-lighting",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Interactive lighting systems to create immersive, dynamic event atmospheres.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/av/av-avt004-interactive-lighting-systems.jpg",
+            "notes": ""
+        },
+        {
+            "id": "AVT005",
+            "code": "SSE-AVT005",
+            "name": "FULLY KITTED OUTSIDE BROADCASTING VAN",
+            "category_id": "av-broadcast",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Fully kitted outside broadcasting (OB) van for professional live production.",
+            "unit": "per hire",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/av/av-avt005-outside-broadcasting-van.jpg",
+            "notes": ""
+        },
+        {
+            "id": "AVT006",
+            "code": "SSE-AVT006",
+            "name": "VIDEO PRODUCTION",
+            "category_id": "av-production",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Professional video production - filming, editing and post-production for your event.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/av/av-avt006-video-production.jpg",
+            "notes": ""
+        },
+        {
+            "id": "AVT007",
+            "code": "SSE-AVT007",
+            "name": "GATE, CROWD AND CRASH BARRIERS",
+            "category_id": "av-crowd-control",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Gate, crowd and crash barriers, including branded barriers, for effective crowd control.",
+            "unit": "per event",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": null,
+            "material": null,
+            "image": "/images/products/av/av-avt007-gate-crowd-crash-barriers.jpg",
+            "notes": ""
+        },
+        {
+            "id": "AVT008",
+            "code": "SSE-AVT008",
+            "name": "GENERATORS",
+            "category_id": "av-power",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Generators from 20 kVA to 250 kVA supplied with the necessary cabling and distribution boxes.",
+            "unit": "per hire",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "20 kVA to 250 kVA",
+            "material": null,
+            "image": "/images/products/av/av-avt008-generators.jpg",
+            "notes": ""
+        },
+        {
+            "id": "AVT009",
+            "code": "SSE-AVT009",
+            "name": "LIGHTING TOWERS",
+            "category_id": "av-power",
+            "colors": [
+                {
+                    "id": "01",
+                    "name": "Standard"
+                }
+            ],
+            "dimensions": "",
+            "price": 0,
+            "price_display": "POA",
+            "description": "Self-powered lighting towers for reliable site-wide illumination.",
+            "unit": "per hire",
+            "is_poa": true,
+            "currency": "KES",
+            "capacity_note": "Self-powered",
+            "material": null,
+            "image": "/images/products/av/av-avt009-lighting-towers.jpg",
+            "notes": ""
+        }
+    ]
+}

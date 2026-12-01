@@ -1,0 +1,72 @@
+/* ── Design Tokens ── Single source of truth for brand colors, fonts, radii ──
+   Source: Silversky Events Brand Guide §7 (Quick Reference Card)
+   Primary: #17ACE3 (Silversky Blue), #939598 (Silversky Silver)
+   Body text: #2C2C2C (near-black), never sky blue or grey
+   Typography: Nunito Bold/SemiBold/Regular (headings + body), Lato fallback */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Lato:wght@400;700&display=swap');
+:root {
+  /* ── Brand Colors (Silversky — per brand guide §7) ── */
+  --brand-blue: #17ACE3;
+  --brand-blue-dark: #1290C4;
+  --brand-blue-pale: #E8F6FC;
+  --brand-blue-light: #f4fbfe;
+  --brand-silver: #939598;
+  --brand-body-text: #2C2C2C;
+  --brand-steel-blue: #2484C6;
+  --brand-light-tint: #E8F5FC;
+
+  /* ── Neutrals ── */
+  --color-bg: #f7f8fa;
+  --color-surface: #fff;
+  --color-text: #2C2C2C;
+  --color-text-secondary: #939598;
+  --color-text-muted: #888;
+  --color-border: #ddd;
+  --color-border-light: #f0f0f0;
+  --color-divider: #f5f5f5;
+
+  /* ── Semantic ── */
+  --color-success: #10B981;
+  --color-success-bg: #D1FAE5;
+  --color-success-text: #065F46;
+  --color-warning: #F59E0B;
+  --color-warning-bg: #FEF3C7;
+  --color-warning-text: #92400E;
+  --color-error: #EF4444;
+  --color-error-bg: #FEE2E2;
+  --color-error-text: #991B1B;
+  --color-info: #3B82F6;
+  --color-info-bg: #DBEAFE;
+  --color-info-text: #1E40AF;
+
+  /* ── Badge status ── */
+  --badge-pending-bg: #FEF3C7;
+  --badge-pending-text: #92400E;
+  --badge-approved-bg: #D1FAE5;
+  --badge-approved-text: #065F46;
+  --badge-invoiced-bg: #DBEAFE;
+  --badge-invoiced-text: #1E40AF;
+  --badge-fulfilled-bg: #E8F6FC;
+  --badge-fulfilled-text: #17ACE3;
+  --badge-cancelled-bg: #FEE2E2;
+  --badge-cancelled-text: #991B1B;
+  --badge-unverified-bg: #F3F4F6;
+  --badge-unverified-text: #6B7280;
+
+  /* ── Typography ── */
+  --font-family: 'Nunito', 'Lato', Arial, Helvetica, sans-serif;
+  --font-heading: 'Nunito', 'Lato', Arial, Helvetica, sans-serif;
+
+  /* ── Radii ── */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 1px 4px rgba(0,0,0,0.06);
+  --shadow-md: 0 1px 6px rgba(0,0,0,0.06);
+  --shadow-lg: 0 4px 16px rgba(0,0,0,0.15);
+}

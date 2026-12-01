@@ -1,0 +1,355 @@
+name: Deploy to Production
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+jobs:
+  test:
+    name: Run Tests
+    uses: ./.github/workflows/test.yml
+
+  deploy:
+    name: Deploy to Production
+    runs-on: ubuntu-latest
+    needs: test
+    if: github.ref == 'refs/heads/main'
+    # Deploy secrets live in the "production" environment, limited to main, so a
+    # workflow edited on another branch can't read them (see docs/deployment.md).
+    environment: production
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v7
+
+      - name: Setup PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, xml, ctype, json, bcmath, gd, dom
+          coverage: none
+
+      - name: Install PHP dependencies (for composer autoloader)
+        run: composer install --prefer-dist --no-progress --no-interaction --no-dev
+
+      # --- NEW vs. OmniSpace: Silversky needs a Node/Vite build step. OmniSpace's legacy
+      # static/ folder is checked straight in; Silversky's assets are compiled by Vite into
+      # public/build and only the COMPILED output ships -- no Node runtime on the server. ---
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: Install Node dependencies and build frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Setup SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PORT: ${{ secrets.SSH_PORT || 22 }}
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+
+          # Diagnostic: is the private key even a valid OpenSSH key? A wrong content
+          # or a PuTTY .ppk here yields "Too many authentication failures" downstream.
+          echo "Validating private key format..."
+          if ssh-keygen -y -f ~/.ssh/deploy_key > /tmp/derived.pub 2>/tmp/keyerr; then
+            echo "Private key OK. Derived public key (compare to server authorized_keys):"
+            cat /tmp/derived.pub
+          else
+            echo "::error::SSH_PRIVATE_KEY is not a valid OpenSSH private key."
+            cat /tmp/keyerr
+            echo "Fix: store the key in OpenSSH PEM format (begins with -----BEGIN OPENSSH PRIVATE KEY-----); convert a PuTTY .ppk via 'puttygen key.ppk -O private-openssh -o key.pem'."
+            exit 1
+          fi
+
+          ssh-keyscan -p $SSH_PORT $SSH_HOST >> ~/.ssh/known_hosts 2>/dev/null
+
+          # publickey-only + IdentitiesOnly so a bad/unauthorized key reports a clean
+          # "Permission denied (publickey)" instead of exhausting MaxAuthTries.
+          ssh -v -o ConnectTimeout=10 -o StrictHostKeyChecking=no -o IdentitiesOnly=yes \
+              -o PreferredAuthentications=publickey -o PubkeyAuthentication=yes \
+              -p $SSH_PORT -i ~/.ssh/deploy_key $SSH_USER@$SSH_HOST "echo SSH_OK" || {
+            echo "::error::SSH connection failed."
+            echo "If the line above says 'Permission denied (publickey)', the key is valid but not authorized for $SSH_USER on the server (or SSH_USER/SSH_HOST/SSH_PORT is wrong)."
+            exit 1
+          }
+
+      - name: Upload archives to server
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PORT: ${{ secrets.SSH_PORT || 22 }}
+        run: |
+          echo "Creating archives..."
+          # NOTE: excludes updated for Silversky -- no static.tar.gz (that was OmniSpace's
+          # legacy asset folder). public/build (Vite output) now ships as part of public.tar.gz.
+          tar czf /tmp/backend.tar.gz \
+            --exclude='.git' --exclude='.env' --exclude='.env.*' \
+            --exclude='vendor' --exclude='public' --exclude='node_modules' \
+            --exclude='artisan.bat' --exclude='test*.php' \
+            --exclude='*.md' --exclude='*.docx' --exclude='*.bat' \
+            --exclude='.github' --exclude='tests' --exclude='docs' \
+            --exclude='phpunit.xml' --exclude='coverage' --exclude='.phpunit.cache' .
+
+          tar czf /tmp/public.tar.gz -C public .
+
+          echo "Uploading archives..."
+          scp -P $SSH_PORT -o IdentitiesOnly=yes -o PreferredAuthentications=publickey -i ~/.ssh/deploy_key /tmp/backend.tar.gz ${SSH_USER}@${SSH_HOST}:/tmp/backend.tar.gz
+          scp -P $SSH_PORT -o IdentitiesOnly=yes -o PreferredAuthentications=publickey -i ~/.ssh/deploy_key /tmp/public.tar.gz ${SSH_USER}@${SSH_HOST}:/tmp/public.tar.gz
+          echo "All archives uploaded."
+
+      - name: Deploy and configure server
+        env:
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+          SSH_USER: ${{ secrets.SSH_USER }}
+          SSH_PORT: ${{ secrets.SSH_PORT || 22 }}
+          # Server paths are secrets so they stay out of this public repo and are masked in logs.
+          APP_DIR: ${{ secrets.APP_DIR }}
+          PUBLIC_DIR: ${{ secrets.PUBLIC_DIR }}
+        run: |
+          if [ -z "$APP_DIR" ] || [ -z "$PUBLIC_DIR" ]; then
+            echo "::error::Set the APP_DIR and PUBLIC_DIR secrets (absolute server paths) in the production environment."
+            exit 1
+          fi
+          ssh -o ConnectTimeout=30 -o IdentitiesOnly=yes -o PreferredAuthentications=publickey -p $SSH_PORT -i ~/.ssh/deploy_key ${SSH_USER}@${SSH_HOST} "APP_DIR='${APP_DIR}' PUBLIC_DIR='${PUBLIC_DIR}' bash -l -s" << 'DEPLOY_ALL'
+          set -e
+
+          # --- Preflight: the server .env must exist and carry real DB credentials ---
+          # (.env is never deployed; it lives on the server.) Without it Laravel falls
+          # back to root/no-password/omnishop_db and `artisan migrate` dies with a
+          # cryptic "Access denied for user 'root'". Fail early with a clear message.
+          if [ ! -f "${APP_DIR}/.env" ]; then
+            echo "::error::${APP_DIR}/.env is missing. Create it with production values (DB_NAME/DB_USER/DB_PASS, APP_KEY, APP_URL) per production-config-reference.md before deploying."
+            exit 1
+          fi
+          if ! grep -q '^DB_PASS=..*' "${APP_DIR}/.env" || grep -q '^DB_NAME=omnishop_db' "${APP_DIR}/.env"; then
+            echo "::error::${APP_DIR}/.env is present but its production DB credentials look unset (need a non-empty DB_PASS and the real DB_NAME, not the omnishop_db default). Fix the server .env, then re-run."
+            exit 1
+          fi
+          # APP_KEY is required for cookie/CSRF encryption; without it every request 500s.
+          if ! grep -qE '^DB_NAME=.+' "${APP_DIR}/.env" || ! grep -qE '^DB_USER=.+' "${APP_DIR}/.env"; then
+            echo "::error::The server .env must set DB_NAME and DB_USER (they have no defaults in code)."
+            exit 1
+          fi
+          if ! grep -qE '^APP_KEY=base64:.+' "${APP_DIR}/.env"; then
+            echo "::error::${APP_DIR}/.env has no APP_KEY. Generate one with 'php artisan key:generate' and keep it stable (rotating it breaks data encrypted under the old key)."
+            exit 1
+          fi
+          if ! grep -qE '^APP_URL=https?://.+' "${APP_DIR}/.env"; then
+            echo "::error::${APP_DIR}/.env has no valid APP_URL (expected e.g. https://shop.silverskyevents.com)."
+            exit 1
+          fi
+          # Non-fatal production-hygiene warnings.
+          grep -qE '^APP_ENV=production'      "${APP_DIR}/.env" || echo "::warning::APP_ENV is not 'production' in the server .env."
+          grep -qE '^APP_DEBUG=(false|0)'     "${APP_DIR}/.env" || echo "::warning::APP_DEBUG is not false in the server .env — leaks stack traces to visitors."
+          grep -qE '^SESSION_SECURE_COOKIE=(true|1)' "${APP_DIR}/.env" || echo "::warning::SESSION_SECURE_COOKIE is not true — the HTTPS session cookie is not marked Secure."
+          grep -qE '^SESSION_DOMAIN=\.'       "${APP_DIR}/.env" && echo "::warning::SESSION_DOMAIN has a leading dot — a common cause of 419/CSRF errors; use the bare host 'shop.silverskyevents.com'."
+          echo "Preflight .env checks passed"
+
+          # --- Backup .env, keeping only the 3 most recent backups ---
+          # (Pruned here, right after the copy, so it runs even if a later step fails.)
+          if [ -f "${APP_DIR}/.env" ]; then
+            cp "${APP_DIR}/.env" "${APP_DIR}/.env.backup.$(date +%Y%m%d%H%M%S)"
+            echo "Backed up .env"
+            ls -t "${APP_DIR}"/.env.backup.* 2>/dev/null | tail -n +4 | xargs rm -f 2>/dev/null || true
+          fi
+
+          # --- Extract backend ---
+          mkdir -p "${APP_DIR}"
+          cd "${APP_DIR}"
+          tar xzf /tmp/backend.tar.gz
+          rm -f /tmp/backend.tar.gz
+          echo "Backend extracted"
+
+          # --- Extract public (includes Vite-built public/build) ---
+          mkdir -p "${PUBLIC_DIR}"
+          cd "${PUBLIC_DIR}"
+          tar xzf /tmp/public.tar.gz
+          rm -f /tmp/public.tar.gz
+          echo "Public files extracted"
+
+          # --- Find composer ---
+          COMPOSER=""
+          for cmd in composer composer.phar /usr/local/bin/composer /opt/cpanel/composer/bin/composer; do
+            if command -v "$cmd" >/dev/null 2>&1 || [ -x "$cmd" ]; then
+              COMPOSER="$cmd"
+              break
+            fi
+          done
+          if [ -z "$COMPOSER" ]; then
+            if [ -f "$HOME/.composer/composer.phar" ]; then
+              COMPOSER="php $HOME/.composer/composer.phar"
+            elif [ -f "$HOME/composer.phar" ]; then
+              COMPOSER="php $HOME/composer.phar"
+            fi
+          fi
+          if [ -z "$COMPOSER" ]; then
+            echo "composer not found, downloading..."
+            cd "${APP_DIR}"
+            php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+            php composer-setup.php --quiet
+            rm composer-setup.php
+            COMPOSER="php composer.phar"
+          fi
+          echo "Using composer: $COMPOSER"
+
+          # --- Install dependencies ---
+          cd "${APP_DIR}"
+          $COMPOSER install --no-dev --optimize-autoloader --no-interaction --no-progress
+          echo "Composer dependencies installed"
+
+          # --- Find PHP ---
+          PHP_BIN=""
+          for cmd in php php83 php8.3 /usr/bin/php /usr/local/bin/php; do
+            if command -v "$cmd" >/dev/null 2>&1 || [ -x "$cmd" ]; then
+              PHP_BIN="$cmd"
+              break
+            fi
+          done
+          PHP_BIN="${PHP_BIN:-php}"
+          echo "Using PHP: $($PHP_BIN -v | head -1)"
+
+          # --- Preflight: required PHP extensions ---
+          MISSING_EXT=""
+          for ext in pdo_mysql mbstring gd xml dom bcmath ctype json fileinfo openssl; do
+            $PHP_BIN -m | grep -iqx "$ext" || MISSING_EXT="$MISSING_EXT $ext"
+          done
+          if [ -n "$MISSING_EXT" ]; then
+            echo "::error::Required PHP extension(s) not loaded on the server:${MISSING_EXT}. Enable them in cPanel (Select PHP Version → Extensions) and re-run."
+            exit 1
+          fi
+          echo "PHP extensions OK"
+
+          # --- Preflight: writable runtime dirs ---
+          cd "${APP_DIR}"
+          mkdir -p storage/app/public storage/framework/cache storage/framework/sessions storage/framework/views storage/logs bootstrap/cache
+          WRITE_FAIL=""
+          for d in storage bootstrap/cache; do
+            [ -w "$d" ] || WRITE_FAIL="$WRITE_FAIL $d"
+          done
+          if [ -n "$WRITE_FAIL" ]; then
+            echo "::error::Not writable by the deploy user:${WRITE_FAIL}. Fix ownership/permissions (chmod -R 775) and re-run."
+            exit 1
+          fi
+          echo "Runtime dirs writable"
+
+          # --- Run migrations ---
+          cd "${APP_DIR}"
+          $PHP_BIN artisan migrate --force
+          echo "Migrations complete"
+
+          # --- Seed assistant starter content (idempotent; never overwrites admin edits) ---
+          $PHP_BIN artisan db:seed --class=AssistantContentSeeder --force || echo "Assistant seed skipped/failed (non-fatal)"
+          echo "Assistant content seeded"
+
+          # --- Set permissions ---
+          chmod -R 775 storage bootstrap/cache 2>/dev/null || true
+          touch storage/logs/laravel.log
+          chmod 664 storage/logs/laravel.log
+          echo "Permissions set"
+
+          # --- Storage symlink (layout-aware) ---
+          # `artisan storage:link` from the CLI would link ${APP_DIR}/public (the CLI's
+          # default public_path), NOT the served ${PUBLIC_DIR}. Create it explicitly so the
+          # 'public' filesystem disk is web-served at /storage. Non-fatal — the app writes
+          # product images straight to ${PUBLIC_DIR}/images/products and uses no Storage disk today.
+          if [ ! -e "${PUBLIC_DIR}/storage" ]; then
+            ln -s "${APP_DIR}/storage/app/public" "${PUBLIC_DIR}/storage" \
+              && echo "Created storage symlink ${PUBLIC_DIR}/storage -> ${APP_DIR}/storage/app/public" \
+              || echo "WARNING: could not create storage symlink (non-fatal)"
+          else
+            echo "Storage symlink already present"
+          fi
+
+          # --- Verify structure ---
+          echo ""
+          echo "=== Verification ==="
+          ls -la artisan
+          ls -la config.php
+          ls -la core/Branding.php
+          ls -la vendor/autoload.php
+          ls -la "${PUBLIC_DIR}/index.php"
+          ls -la "${PUBLIC_DIR}/brand/logo-standard.svg" || echo "WARNING: logo-standard.svg missing"
+          ls -ld "${PUBLIC_DIR}/images/products" || echo "WARNING: products image directory missing"
+          ls -la "${PUBLIC_DIR}/build" 2>/dev/null || echo "WARNING: public/build missing -- did the Vite build run?"
+          [ -f .env ] && echo ".env: OK" || echo "WARNING: .env missing"
+          # The Vite manifest is required for every page to resolve its JS/CSS; a missing
+          # one means a blank/broken storefront, so fail hard.
+          if [ ! -f "${PUBLIC_DIR}/build/manifest.json" ] && [ ! -f "${PUBLIC_DIR}/build/.vite/manifest.json" ]; then
+            echo "::error::${PUBLIC_DIR}/build/manifest.json is missing — the Vite build did not ship. Aborting."
+            exit 1
+          fi
+          echo "Vite manifest: OK"
+          [ -L "${PUBLIC_DIR}/storage" ] && echo "storage symlink: OK" || echo "WARNING: ${PUBLIC_DIR}/storage symlink missing"
+
+          # --- Clear and rebuild caches ---
+          cd "${APP_DIR}"
+          $PHP_BIN artisan cache:clear 2>/dev/null || true
+          $PHP_BIN artisan config:clear 2>/dev/null || true
+          $PHP_BIN artisan view:clear 2>/dev/null || true
+          $PHP_BIN artisan config:cache 2>/dev/null || true
+          $PHP_BIN artisan route:cache 2>/dev/null || true
+
+          # --- Post-deploy health check ---
+          # Authoritative gate: can the framework boot with the freshly cached prod config?
+          # `artisan --version` loads the console kernel and app config and is always present
+          # (unlike `artisan tinker`, which needs the dev-only psy/psysh and is absent under
+          # `composer install --no-dev`). config:cache/route:cache above already booted the app,
+          # so this only fails if the app genuinely cannot boot.
+          if $PHP_BIN artisan --version >/tmp/ver.out 2>/tmp/ver.err; then
+            echo "Framework boot OK: $(cat /tmp/ver.out)"
+          else
+            echo "::error::Framework failed to boot after deploy (artisan --version failed) — the live site is likely down. See error below."
+            cat /tmp/ver.err || true
+            exit 1
+          fi
+
+          # Best-effort HTTP reachability check (WARNING only, never fails the deploy):
+          # many cPanel hosts block a server from curling its own public hostname
+          # (hairpin NAT / firewall), so a non-200 here does not mean the site is down.
+          # Strip quotes AND a trailing CR (\015) so a CRLF .env doesn't mangle the URL.
+          APP_URL_RAW="$(grep -E '^APP_URL=' .env | head -1 | cut -d= -f2-)"
+          HEALTH_URL="$(printf '%s' "$APP_URL_RAW" | tr -d '\042\047\015' | sed 's#/*$##')/up"
+          if command -v curl >/dev/null 2>&1; then
+            echo "Reachability check: ${HEALTH_URL}"
+            HTTP_CODE="$(curl -s -o /tmp/up.out -w '%{http_code}' -L --max-time 20 "${HEALTH_URL}")" || HTTP_CODE="000"
+            if [ "$HTTP_CODE" = "200" ]; then
+              echo "Reachability OK (HTTP 200)"
+            else
+              echo "::warning::${HEALTH_URL} returned HTTP ${HTTP_CODE} from the server itself. If the site loads in a browser this is just the host blocking loopback-to-its-own-domain; otherwise check DNS/proxy/firewall and APP_URL."
+            fi
+          else
+            echo "::warning::curl not available on the server; skipped the HTTP reachability check (framework boot already verified)."
+          fi
+
+          echo ""
+          echo "=== Deployment Complete ==="
+          echo "Backend files: $(find ${APP_DIR} -type f | wc -l)"
+          echo "Public files: $(find ${PUBLIC_DIR} -type f | wc -l)"
+          DEPLOY_ALL
+
+      - name: Deployment confirmation
+        run: |
+          echo "=== Deployment Summary ==="
+          echo "Commit: ${{ github.sha }}"
+          echo "Branch: ${{ github.ref_name }}"
+          echo "Deployed at: $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
+          echo "Deployment completed successfully!"
+
+      - name: Cleanup SSH
+        if: ${{ always() }}
+        run: rm -rf ~/.ssh/deploy_key

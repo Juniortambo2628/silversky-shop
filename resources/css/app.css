@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --brand-blue: #17ACE3;
+        --brand-blue-dark: #1290C4;
+        --brand-blue-pale: #E8F6FC;
+        --brand-blue-light: #f4fbfe;
+        --brand-silver: #939598;
+        --brand-body-text: #2C2C2C;
+    }
+
+    body {
+        font-family: 'Nunito', 'Lato', Arial, Helvetica, sans-serif;
+        color: #2C2C2C;
+    }
+}
+
+@layer components {
+    .btn-primary {
+        @apply bg-[#17ACE3] text-white px-4 py-2 rounded-lg font-semibold hover:bg-[#1290C4] transition-colors;
+    }
+
+    .btn-secondary {
+        @apply bg-gray-200 text-gray-700 px-4 py-2 rounded-lg font-semibold hover:bg-gray-300 transition-colors;
+    }
+
+    .btn-danger {
+        @apply bg-red-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-red-700 transition-colors;
+    }
+
+    .card {
+        @apply bg-white rounded-lg shadow-sm border border-gray-200;
+    }
+
+    .input-field {
+        @apply w-full border-gray-300 rounded-lg focus:border-[#17ACE3] focus:ring-[#17ACE3];
+    }
+}
+
+/* ── DRY page transitions ── keyed on the Inertia page in app.jsx, so every
+   navigation replays a subtle fade/rise with no per-page boilerplate. */
+@keyframes pageFade {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+.page-transition {
+    animation: pageFade 0.22s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .page-transition { animation: none; }
+}

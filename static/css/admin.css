@@ -1,0 +1,50 @@
+/* ── Admin Layout ── */
+.topbar {
+  background: linear-gradient(135deg, var(--brand-teal), var(--brand-teal-dark));
+  color: #fff; padding: 0 28px; height: 56px;
+  display: flex; align-items: center; justify-content: space-between;
+  position: sticky; top: 0; z-index: 1000;
+}
+.topbar h1 { font-size: 17px; font-weight: 700; color: #fff; }
+.topbar .topbar-link { color: #fff; text-decoration: none; font-size: 13px; opacity: 0.85; }
+.topbar .topbar-link:hover { opacity: 1; }
+
+.nav {
+  background: #fff; border-bottom: 1px solid var(--color-border); padding: 0 28px;
+  display: flex; gap: 4px; overflow-x: auto; position: sticky; top: 56px; z-index: 999;
+}
+.nav a {
+  display: inline-block; padding: 14px 16px; font-size: 13px; font-weight: 600;
+  color: var(--color-text-secondary); text-decoration: none; border-bottom: 3px solid transparent; white-space: nowrap;
+}
+.nav a:hover { color: var(--brand-teal); }
+.nav a.active { color: var(--brand-teal); border-bottom-color: var(--brand-teal); }
+
+.container { max-width: 1300px; margin: 0 auto; padding: 28px 24px; }
+
+/* ── Reusable Components ── */
+.btn { display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; border-radius: 7px; font-size: 13px; font-weight: 600; font-family: inherit; cursor: pointer; text-decoration: none; border: none; transition: all 0.2s; }
+.btn-primary { background: var(--brand-teal); color: #fff; }
+.btn-outline { background: #fff; color: var(--brand-teal); border: 1.5px solid var(--brand-teal); }
+.btn-sm { padding: 6px 12px; font-size: 12px; }
+
+.alert { padding: 12px 18px; border-radius: 8px; margin-bottom: 20px; font-size: 13px; display: flex; align-items: center; gap: 10px; }
+.alert-success { background: var(--color-success-bg); color: var(--color-success-text); border: 1px solid var(--brand-teal-pale); }
+.alert-error { background: var(--color-error-bg); color: #991b1b; border: 1px solid var(--color-error-bg); }
+.btn-danger { background: var(--color-error); color: #fff; padding: 6px 12px; font-size: 12px; }
+
+/* ── SortableJS ── */
+.sortable-ghost { opacity: 0.4; background: var(--brand-teal-pale); }
+.sortable-chosen { box-shadow: 0 4px 14px rgba(10,150,150,0.2); }
+.drag-handle { cursor: grab; color: var(--color-border); font-size: 16px; padding: 0 6px; }
+.drag-handle:active { cursor: grabbing; }
+
+/* ── Tables ── */
+.table-wrap { background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,0.06); overflow: hidden; margin-bottom: 24px; }
+
+/* ── Skeleton ── */
+@keyframes skeleton-pulse { 0%{background-color:rgba(165,165,165,0.1)} 50%{background-color:rgba(165,165,165,0.3)} 100%{background-color:rgba(165,165,165,0.1)} }
+.skeleton { animation: skeleton-pulse 1.5s infinite ease-in-out; border-radius: 4px; display: inline-block; min-height: 1em; width: 100%; }
+
+/* ── Alpine.js ── */
+[x-cloak] { display: none !important; }
