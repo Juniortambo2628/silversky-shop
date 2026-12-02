@@ -44,6 +44,17 @@ pull requests by author, not branch name.
 Merge with a merge commit (the repository's convention). Never force-push or
 rewrite the Silver Sky team's branch.
 
+## Team issues and content
+
+- **`[Team]` issues** are the team's feedback, problems and ideas, written up by
+  their Claude. Triage them like requests: reply in plain words with what will
+  happen, then fix them in a normal pull request that closes the issue, or say
+  why not.
+- **`[Content]` pull requests** add photos or logos under `content-inbox/`.
+  Check `NOTES.md` (and, for OmniSpace, the photographer credit and permission),
+  load the files through `/admin`, then close the pull request without merging
+  so client files don't pile up in the repository. Never merge documents.
+
 ## Talking to the Silver Sky team
 
 - Write review comments in plain language: what you saw, why it matters, what to

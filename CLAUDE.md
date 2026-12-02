@@ -39,6 +39,34 @@ automatically (`.github/workflows/deploy.yml`). There is no staging. So:
    chatbot answers, settings), say so: it is quicker there and needs no pull
    request.
 
+## Working with the team: changes, feedback and files
+
+The team is not technical. Keep every reply in plain words: say what will change
+and that it has been "sent to Kevin for approval". Don't talk about branches,
+commits or pull requests unless they ask. Every request ends in one of three
+places:
+
+1. **A change you can make** (wording, layout, styling): make it and open a pull
+   request as described below. Kevin approves it and it goes live.
+2. **Feedback, a problem or an idea** they don't want built yet, or anything in a
+   high-risk area: open a GitHub issue in this repository instead of changing
+   code. Title it `[Team] <short plain summary>`. In the body, put their own
+   words, the page or link, what they expected and what they saw, and any
+   figures with their source. Then tell them it has been passed to Kevin. When
+   unsure whether they want a change or a note, ask.
+3. **Files they share** (photos, logos, documents):
+   - The repository is public. **Never commit documents** such as company
+     profiles, letters, price lists, contracts or anything marked confidential.
+     Read them in the conversation, use the facts (with the document and page
+     as the source), and leave the file out.
+   - Photos and logos meant for the site go on a branch under
+     `content-inbox/<YYYY-MM-DD>-<short-topic>/`, with a `NOTES.md` listing each
+     file and which product or page it belongs to. Open a pull request titled
+     `[Content] <topic>`. Kevin loads them through `/admin`; they never go live
+     straight from the inbox.
+   - If the change is something staff can do themselves in `/admin`
+     (products, prices, images, stock, promotions, add-on tips, recommendation questions, settings), say so as well: it is quicker and needs no approval.
+
 ## Content rules
 
 - **No invented prices or facts.** Prices come from Silver Sky's rate card or
